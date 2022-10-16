@@ -16,10 +16,10 @@ flowchart TB
         OperationParser--SINGLE OPERATOR-->BinaryOperationNode
         OperationParser--SINGLE VALUE-->ValueNode
 
-        VariableAssignNode-->INode
-        ComparisonOperationNode-->IOperationNode 
-        BinaryOperationNode-->IOperationNode
-        ValueNode-->IValueNode
+        VariableAssignNode-.->INode
+        ComparisonOperationNode-.->IOperationNode 
+        BinaryOperationNode-.->IOperationNode
+        ValueNode-.->IValueNode
 
         subgraph Nodes
             direction TB
