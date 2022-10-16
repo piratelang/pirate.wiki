@@ -1,3 +1,4 @@
-Test 1
-- 2
-  - 3
+- Structure
+  - [Interpreter](https://github.com/piratelang/PirateLang/wiki/Interpreter)
+  - [Lexer](https://github.com/piratelang/PirateLang/wiki/Lexer)
+  - [Parser](https://github.com/piratelang/PirateLang/wiki/Parser)
