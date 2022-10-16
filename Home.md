@@ -1,1 +1,8 @@
 Welcome to the PirateLang wiki!
+
+### PirateLexer
+Takes a .pirate file and lexes it into a list of tokens
+### PirateParser
+Takes a list of tokens from the lexer and prases it to the python syntax
+### PirateInterpreter
+Runs a python engine and runtime in C# to run the python code from the Parser.
