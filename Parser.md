@@ -1,3 +1,4 @@
+## Structural Diagrams
 ```mermaid
 flowchart TB
     Parser==StartParse==>TokenType
